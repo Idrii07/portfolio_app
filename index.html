@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammed Idrish.A - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <img src="WhatsApp Image 2025-08-04 at 11.19.06_6ab2348clllll.jpg" alt="My Picture">
+            <h1>Mohammed Idrish.A</h1>
+            <p>Fresher|B.Tech</p>
+            <div class="icons">
+                <a href="http://www.linkedin.com/in/mohammed-idrish-b3b065285" target="_blank"><img src="social-media.png" alt="LinkedIn"></a>
+                <a href="https://github.com/Idrii07" target="_blank"><img src="github.png" alt="GitHub"></a>
+                <a href="https://drive.google.com/file/d/1E5nDgbbYQEixh6R0hJ5DbLu0iajK5gG6/view?pli=1" target="_blank"><img src="cv.png" alt="Resume"></a>
+            </div>
+        </div>
+    </header>
+    
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>Enthusiastic B.Tech student specializing in Information Technology with a strong foundation in core Python, HTML/CSS, Flutter, SQL and basics in Java, JavaScript. Proven ability to adapt quickly to new technologies and eager to leverage academic knowledge and hands-on experiences to contribute effectively to dynamic teams. Passionate about software development, problem-solving, and continuous learning. Seeking opportunities to grow professionally and make meaningful contributions in the field of IT.</p>
+        </div>
+    </section>
+    
+    <section id="skills">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skills-list">
+                <div class="skill">
+                    <h3>Soft Skills</h3>
+                    <ul>
+                        <li>Communication</li>
+                        <li>Teamwork</li>
+                        <li>Problem-solving</li>
+                        <li>Analytical thinking</li>
+                    </ul>
+                </div>
+                <div class="skill">
+                    <h3>Technical Skills</h3>
+                    <ul>
+                        <li>Python</li>
+                        <li>Flutter</li>
+                        <li>HTML, CSS</li>
+                        <li>FullStack WebDevelopment</li>
+                        <li>MySQL</li>
+                        <li>Java (Basics)</li>
+                        <li>JavaScript (Basics)</li>
+                        
+                        
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+   
+    <section id="certifications">
+        <a class="container">
+            <h2>Certifications</h2>
+            <a>
+                <li>FullStack Web Development - <a href="https://drive.google.com/file/d/1XporO2p2f--ZkHdhNh8RQ6VTcBSFrwyS/view?usp=drive_link" target="_blank">Udemy</li></a>
+                <li>Python Essentials - <a href="https://drive.google.com/file/d/18253U2AiGi-fu-x9eGIvzvln5svmPXI-/view?usp=drive_link" target="_blank">EduPrep</li></a>
+                <li>AI for Beginners - <a href="https://drive.google.com/file/d/1e8XUxWXUd6z_Kcw2N7AiG6X6xaroHS2J/view?usp=drive_link" target="_blank">HP Life</li></a>
+            </ul>
+        </div>
+    </section>
+    
+    <section id="projects">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="project">
+                <h3>Smart Helmet</h3>
+                <li>Overview : Developed a Smart Helmet for the Riders Safety from accidents.</li>
+                <li>System designing and development : Designed and implemented core modules for Riders to avoid themselves from accidents.</li>
+                <li>User-Interface : Developed a user-friendly mobile application for real-time monitoring, emergency alerts, and seamless interaction with smart helmet features.</li>
+                <li>Database Management : Utilized cloud-based data storage to securely log accident records and sensor data, enabling efficient access and analysis by authorities and medical responders.</li>
+                <p>Technology statck : </p>
+                    <li>Front end - Blynk Mobile Application</li>
+                    <li>Backend -  ESP32 Microcontroller, Blynk IoT Platform</li>
+                    <li>Database : Cloud-Based Data Storage</li>
+                </li>
+        <br>
+            </div>
+            <!-- Add more projects as needed -->
+            <h3>LED Display</h3>
+            <li>Abstract: Designed and developed an IoT-based LED display system for remote message updates. Integrated wi-fi connectivity to enable real-time content control via a mobile app or web interface. </li>
+            
+
+            </div>
+    </section>
+    <footer>
+        <div class="container">
+            <ul class="contact-icons">
+                <li><h3>Contact</h3></li>
+                <li><a href="mailto:idrishidrish571@gmail.com" target="_blank"><img src="new.png" alt="Email"> idrishidrish571@gmail.com</li></a>
+                <li><img src="phone.png" alt="Phone"> +91 9003355265</li>
+            </ul>
+        </div>
+        
+    </footer>
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#projects">Projects</a></li>
+        </ul>
+    </nav>
+    
+</body>
+<script>
+    // Intersection Observer for fade-in sections
+    const sections = document.querySelectorAll('section');
+
+    const options = {
+        root: null,
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add('in-view');
+            observer.unobserve(entry.target);
+        });
+    }, options);
+
+    sections.forEach(section => {
+        observer.observe(section);
+    });
+</script>
+
+</html>
